@@ -1203,6 +1203,14 @@
     "featured": false
   },
   {
+    "name": "1sec.tools AI Cost Calculator",
+    "url": "https://1sec.tools/tools/ai-cost-calculator",
+    "description": "Compare AI API token costs across 21 models and estimate prompt spend; runs in the browser with no login.",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
